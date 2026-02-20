@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" style="background-color:rgb(148, 217, 236); color:black;">
+        <a href="#" class="logo" style="color: rgb(65, 140, 225);">PORTFOLIO</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>CHHAN SOPHAL</span></h1>
+            <h2>Web Developer</h2>
+            <p>I create beautiful, functional websites that help businesses grow.</p>
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="#portfolio" class="btn secondary">View Work</a>
+        </div>
+        <div class="hero-image">
+            <img src="image/photo_2025-02-02_22-20-45.jpg" alt="Profile Photo">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>Get to know me</p>
+        </div>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="image/photo_2024-10-25_15-01-38.jpg" alt="About Me">
+            </div>
+            <div class="about-text">
+                <h3>Who am I?</h3>
+                <p>I'm a passionate web developer with 5 years of experience creating modern websites and web applications. I specialize in front-end development using HTML, CSS, JavaScript, and React.</p>
+                
+                <div class="skills">
+                    <h4>My Skills</h4>
+                    <div class="skill-item">
+                        <span>HTML/CSS</span>
+                        <div class="skill-bar">
+                            <div class="skill-level html">90%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>JavaScript</span>
+                        <div class="skill-bar">
+                            <div class="skill-level js">80%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>React</span>
+                        <div class="skill-bar">
+                            <div class="skill-level react">75%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="#" class="btn">Download CV</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="section-title">
+            <h2>My Portfolio</h2>
+            <p>Recent Projects</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <img src="image/Ecommerce Website.jpg" alt="Project 1">
+                <div class="portfolio-overlay">
+                    <h3>E-commerce Website</h3>
+                    <p>HTML, CSS, JavaScript</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="image/Best Blogging.jpg" alt="Project 2">
+                <div class="portfolio-overlay">
+                    <h3>Blog Platform</h3>
+                    <p>React, Node.js</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="image/Stats-of-mobile-app-development-1024x683.png" alt="Project 3">
+                <div class="portfolio-overlay">
+                    <h3>Mobile App</h3>
+                    <p>React Native</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="section-title">
+            <h2>My Services</h2>
+            <p>What I Offer</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Custom website development tailored to your business needs.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Responsive Design</h3>
+                <p>Websites that look great on all devices.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-paint-brush"></i>
+                <h3>UI/UX Design</h3>
+                <p>Beautiful and intuitive user interfaces.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Contact Me</h2>
+            <p>Get in Touch</p>
+        </div>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>chhansophal@gmail.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+855 96 680 93 40</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>PHNOM PENH, CAMBODIA</p>
+                </div>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject">
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="social-links">
+            <a href="https://web.facebook.com/"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+        <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
